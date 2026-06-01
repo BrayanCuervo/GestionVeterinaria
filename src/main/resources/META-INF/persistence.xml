@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence version="3.0" xmlns="https://jakarta.ee/xml/ns/persistence" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://jakarta.ee/xml/ns/persistence https://jakarta.ee/xml/ns/persistence/persistence_3_0.xsd">
+  <!-- Define Persistence Unit -->
+  <persistence-unit name="veterinariaPU" >
+    
+    <provider>org.eclipse.persistence.jpa.PersistenceProvider</provider>
+    
+    <class>com.compensar.veterinaria.model.entity.Alergia</class>
+    <class>com.compensar.veterinaria.model.entity.HistorialClinico</class>
+    <class>com.compensar.veterinaria.model.entity.Mascota</class>
+    <class>com.compensar.veterinaria.model.entity.MascotaAlergia</class>
+    <class>com.compensar.veterinaria.model.entity.Medicamento</class>
+    <class>com.compensar.veterinaria.model.entity.Propietario</class>
+    <class>com.compensar.veterinaria.model.entity.Tratamiento</class>
+    <class>com.compensar.veterinaria.model.entity.Vacuna</class>
+    <class>com.compensar.veterinaria.model.entity.Vacunacion</class>
+    <class>com.compensar.veterinaria.model.entity.Veterinario</class>
+    <class>com.compensar.veterinaria.model.entity.Rol</class>
+    <class>com.compensar.veterinaria.model.entity.Usuario</class>
+    <class>com.compensar.veterinaria.model.entity.UsuarioRol</class>
+    
+    <properties>
+        <!-- Conexión -->
+        <property name="jakarta.persistence.jdbc.url" value="jdbc:mysql://localhost:3306/veterinaria"/>
+        <property name="jakarta.persistence.jdbc.user" value="root"/>
+        <property name="jakarta.persistence.jdbc.password" value=""/>
+        <property name="jakarta.persistence.jdbc.driver" value="com.mysql.cj.jdbc.Driver"/>
+
+        <!-- EclipseLink -->
+        <property name="eclipselink.ddl-generation" value="none"/>
+        <property name="eclipselink.logging.level" value="FINE"/>
+        
+        <property name="eclipselink.jpa.uppercase-column-names" value="false"/>
+        <property name="eclipselink.orm.throw.exceptions" value="true"/>
+    </properties>
+  </persistence-unit>
+</persistence>
